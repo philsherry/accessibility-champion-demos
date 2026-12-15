@@ -115,7 +115,7 @@ test.describe('admin — order management', () => {
     // This repo's Chromium (bundled with the pinned Playwright version)
     // supports `appearance: base-select` unconditionally — confirmed
     // directly via getComputedStyle() before writing this test, see
-    // docs/superpowers/specs/2026-07-11-admin-status-select-icons-design.md's
+    // .superpowers/specs/2026-07-11-admin-status-select-icons-design.md's
     // "Verification" section. No feature-detection/skip needed here.
     //
     // Every <select> on this page carries all 4 <option>s regardless of

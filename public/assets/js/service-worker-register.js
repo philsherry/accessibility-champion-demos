@@ -7,7 +7,7 @@
  * against the current page's URL — correct both when serving from the
  * site root locally and from GitHub Pages' /accessibility-champion-demos/
  * project-site subpath. See
- * docs/superpowers/specs/2026-07-10-offline-caching-design.md.
+ * .superpowers/specs/2026-07-10-offline-caching-design.md.
  */
 if ('serviceWorker' in navigator) {
   window.addEventListener('load', () => {

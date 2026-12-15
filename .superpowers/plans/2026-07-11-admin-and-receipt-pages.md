@@ -2,7 +2,7 @@
 
 > **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development (recommended) or superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking.
 
-**Goal:** Add `admin.html` (a staff order-management view: filterable table, per-row status update with save confirmation) and `receipt.html` (a subscription order receipt reached from checkout, with a print stylesheet and a share button), per `docs/superpowers/specs/2026-07-11-admin-and-receipt-pages-design.md`.
+**Goal:** Add `admin.html` (a staff order-management view: filterable table, per-row status update with save confirmation) and `receipt.html` (a subscription order receipt reached from checkout, with a print stylesheet and a share button), per `.superpowers/specs/2026-07-11-admin-and-receipt-pages-design.md`.
 
 **Architecture:** Both pages follow this repo's established per-page pattern — hand-duplicated header/footer markup, one CSS file and one JS file per page, no build step. Two small DRY prerequisites land first: `PLANS` (subscription data) moves out of `checkout.js` into a shared `plans-data.js` global script so `receipt.js` can reuse it without duplication, and `.filter-bar`/`.filter-btn` move from `index.css` into `base.css` so `admin.html` can reuse the exact same filter pattern `index.html` already has. `admin.html`'s table is `orders.html`'s accessible-table pattern made editable (native `<select>` + explicit Save button, not save-on-change, to avoid a WCAG 3.2.2 change-of-context), with `localStorage`-backed status persistence and Customizable-Select styling behind `@supports`.
 
@@ -1933,7 +1933,7 @@ In `TODO.md`, find:
 Replace with:
 
 ```markdown
-- [x] **Build the sketched extensions** — `admin.html` (staff order management) and `receipt.html` (order receipt, reached from checkout). Design: `docs/superpowers/specs/2026-07-11-admin-and-receipt-pages-design.md`. Plan: `docs/superpowers/plans/2026-07-11-admin-and-receipt-pages.md`. `store.html` (retail store locator) and per-order historical receipt links remain unbuilt — see the design doc's "Out of scope."
+- [x] **Build the sketched extensions** — `admin.html` (staff order management) and `receipt.html` (order receipt, reached from checkout). Design: `.superpowers/specs/2026-07-11-admin-and-receipt-pages-design.md`. Plan: `.superpowers/plans/2026-07-11-admin-and-receipt-pages.md`. `store.html` (retail store locator) and per-order historical receipt links remain unbuilt — see the design doc's "Out of scope."
 ```
 
 - [ ] **Step 2: Commit**

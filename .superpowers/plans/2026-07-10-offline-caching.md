@@ -8,7 +8,7 @@
 
 **Tech Stack:** Vanilla JS (ES6+, classic `<script src>`, no modules/bundler), the Cache API, the Service Worker API, Playwright for tests.
 
-**Spec:** `docs/superpowers/specs/2026-07-10-offline-caching-design.md` — read it for the full rationale (why this repo first, the async-waitUntil research, what's explicitly out of scope).
+**Spec:** `.superpowers/specs/2026-07-10-offline-caching-design.md` — read it for the full rationale (why this repo first, the async-waitUntil research, what's explicitly out of scope).
 
 ## Global Constraints
 
@@ -54,7 +54,7 @@
  * devices still on Chrome 40–59. Safari didn't ship service workers
  * until Safari 11.1 (after the spec fix landed), so this specific bug
  * never applied there. See
- * docs/superpowers/specs/2026-07-10-offline-caching-design.md for the
+ * .superpowers/specs/2026-07-10-offline-caching-design.md for the
  * full research behind keeping this.
  *
  * Vendored verbatim from
@@ -512,7 +512,7 @@ importScripts('assets/js/async-waituntil-polyfill.js');
 // returning visitors. No build step generates this automatically — it's
 // a deliberate manual step, same as the reference implementation this is
 // adapted from (resilientwebdesign.com/serviceworker.js). See
-// docs/superpowers/specs/2026-07-10-offline-caching-design.md.
+// .superpowers/specs/2026-07-10-offline-caching-design.md.
 const CACHE_VERSION = 'nip-claw-v1';
 
 // Every URL below is relative (no leading slash) so it resolves against
@@ -925,7 +925,7 @@ By the end of this task, every file `service-worker.js`'s `PRECACHE_URLS` (Task 
  * against the current page's URL — correct both when serving from the
  * site root locally and from GitHub Pages' /accessibility-champion-demos/
  * project-site subpath. See
- * docs/superpowers/specs/2026-07-10-offline-caching-design.md.
+ * .superpowers/specs/2026-07-10-offline-caching-design.md.
  */
 if ('serviceWorker' in navigator) {
   window.addEventListener('load', () => {
@@ -1196,7 +1196,7 @@ git commit -m "test: regenerate visual baselines and document offline.html"
 ```md
 # Offline caching — findings from the demo-site trial
 
-Trial run of `.planning/backlog/feat-offline-caching.md`, built first on `accessibility-champion-demos` (a static, no-build-step site) to de-risk the approach before attempting it on this SvelteKit site. Full design: `accessibility-champion-demos/docs/superpowers/specs/2026-07-10-offline-caching-design.md`. Implementation plan: `accessibility-champion-demos/docs/superpowers/plans/2026-07-10-offline-caching.md`.
+Trial run of `.planning/backlog/feat-offline-caching.md`, built first on `accessibility-champion-demos` (a static, no-build-step site) to de-risk the approach before attempting it on this SvelteKit site. Full design: `accessibility-champion-demos/.superpowers/specs/2026-07-10-offline-caching-design.md`. Implementation plan: `accessibility-champion-demos/.superpowers/plans/2026-07-10-offline-caching.md`.
 
 ## What worked
 
