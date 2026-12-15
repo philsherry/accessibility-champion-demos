@@ -2,7 +2,7 @@
 
 > **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development (recommended) or superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking.
 
-**Goal:** Add a status icon to every `<option>` in `admin.html`'s status `<select>`, alongside the existing colour-coding and real text label, per the design in `docs/superpowers/specs/2026-07-11-admin-status-select-icons-design.md`.
+**Goal:** Add a status icon to every `<option>` in `admin.html`'s status `<select>`, alongside the existing colour-coding and real text label, per the design in `.superpowers/specs/2026-07-11-admin-status-select-icons-design.md`.
 
 **Architecture:** A single hidden SVG `<symbol>` sprite (4 icons, one per status) added once near the top of `admin.html`; each of the 24 `<option>` elements (4 statuses × 6 rows) gets a `<svg class="icon" aria-hidden="true"><use></svg>` + `<span>` wrapping its existing text, instead of a bare text node. One new CSS `gap` declaration in `admin.css`. No JS changes — `admin.js` already reads `select.value`, never option text.
 
@@ -40,7 +40,7 @@ Add this test to `tests/components/admin.spec.ts`, inside the existing `test.des
     // This repo's Chromium (bundled with the pinned Playwright version)
     // supports `appearance: base-select` unconditionally — confirmed
     // directly via getComputedStyle() before writing this test, see
-    // docs/superpowers/specs/2026-07-11-admin-status-select-icons-design.md's
+    // .superpowers/specs/2026-07-11-admin-status-select-icons-design.md's
     // "Verification" section. No feature-detection/skip needed here.
     //
     // Every <select> on this page carries all 4 <option>s regardless of

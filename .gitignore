@@ -4,3 +4,6 @@
 node_modules/
 playwright/.cache/
 screenshots/
+
+# Superpowers scratch (specs, plans and sdd stay tracked)
+.superpowers/brainstorm/

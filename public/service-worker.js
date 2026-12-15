@@ -13,7 +13,7 @@ importScripts('assets/js/async-waituntil-polyfill.js');
 // (which runs against the raw, unsubstituted source), this stays
 // literally "nip-claw-__BUILD_ID__", which is still a perfectly valid
 // (if unchanging) cache name for dev/test purposes. See
-// docs/superpowers/specs/2026-07-10-offline-caching-design.md.
+// .superpowers/specs/2026-07-10-offline-caching-design.md.
 const CACHE_VERSION = 'nip-claw-__BUILD_ID__';
 
 // Every URL below is relative (no leading slash) so it resolves against

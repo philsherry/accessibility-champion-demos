@@ -14,7 +14,7 @@
  * devices still on Chrome 40–59. Safari didn't ship service workers
  * until Safari 11.1 (after the spec fix landed), so this specific bug
  * never applied there. See
- * docs/superpowers/specs/2026-07-10-offline-caching-design.md for the
+ * .superpowers/specs/2026-07-10-offline-caching-design.md for the
  * full research behind keeping this.
  *
  * Vendored verbatim from

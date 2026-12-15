@@ -31,12 +31,12 @@ Never a file-level or block-level disable without checking the targeted alternat
 
 ## Planning artefacts
 
-Design specs and implementation plans for features on this site live under `docs/superpowers/`, not `.claude/`:
+Design specs and implementation plans for features on this site live under `.superpowers/` (all superpowers files do; only `.superpowers/brainstorm/` is git-ignored):
 
 | Type | Path |
 |---|---|
-| Design specs | `docs/superpowers/specs/YYYY-MM-DD-<topic>-design.md` |
-| Implementation plans | `docs/superpowers/plans/YYYY-MM-DD-<topic>.md` |
+| Design specs | `.superpowers/specs/YYYY-MM-DD-<topic>-design.md` |
+| Implementation plans | `.superpowers/plans/YYYY-MM-DD-<topic>.md` |
 
 ## Reports
 

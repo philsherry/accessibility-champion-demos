@@ -24,7 +24,7 @@
    resolves against the computed `color-scheme` property below, so one
    declaration serves all three states (system default / explicit light
    / explicit dark) instead of three near-duplicate blocks.
-   See docs/superpowers/specs/2026-07-10-dark-mode-design.md
+   See .superpowers/specs/2026-07-10-dark-mode-design.md
    -------------------------------------------------- */
 
 :root {
